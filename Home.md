@@ -2,7 +2,6 @@
 
 Here you can find how to install and use our PIM.
 
-* Installation
-* Use your own host to chat
-* Use our website to chat
-* FAQ
+* [Using your own host to chat](https://github.com/GregorBoxer-sudo/SRZ-Messenger/wiki/Using-your-own-host)
+* [Using our website to chat](https://github.com/GregorBoxer-sudo/SRZ-Messenger/wiki/Using-our-website)
+* [FAQ](https://github.com/GregorBoxer-sudo/SRZ-Messenger/wiki/FAQ)
