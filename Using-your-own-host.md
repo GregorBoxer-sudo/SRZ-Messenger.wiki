@@ -6,4 +6,5 @@
    the tab "import". You can find it in the Git folder as chats.sql. 
 5. Next, edit the file "dbh.php" in the directory "PHP".
 6. You have to enter the name of your newly created database and the desired user's log-in data.
+
 `NOTE: Do not forget to change the hostname. If the database is not on another server, the host will be the "localhost" by default. You can start using the messenger immediately, once you have adjusted everything.`
