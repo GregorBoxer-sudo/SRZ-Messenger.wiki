@@ -2,4 +2,4 @@
    Vor erster Inbetriebnahme checken ob im
      _“FILESYSTEM-Messages” Verzeichnis_
    allgemeine READ/WRITE Berechtigungen erteilt sind (siehe Bild)
-![bild](https://drive.google.com/file/d/15iBr0v20zuhE64jQse93TS_KBRTtmCLq/preview)
+[Bild](https://drive.google.com/file/d/15iBr0v20zuhE64jQse93TS_KBRTtmCLq/preview)
